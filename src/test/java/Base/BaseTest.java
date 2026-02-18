@@ -1,14 +1,17 @@
+
 package Base;
 
-
-import org.openqa.selenium.WebDriver;
+import Pages.LoginPage;
 import utilities.BrowserFactory;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.support.PageFactory;
 
 public class BaseTest {
     BrowserFactory browserFactory = new BrowserFactory();
 
-    public final String url = "https://www.ndosiautomation.co.za/";
+    public final String url = "https://ndosisimplifiedautomation.vercel.app/";
     public final String browserChoice = "chrome";
 
     public final WebDriver driver = browserFactory.startBrowser(browserChoice, url);
+    public LoginPage loginPage = PageFactory.initElements(driver, LoginPage.class);
 }

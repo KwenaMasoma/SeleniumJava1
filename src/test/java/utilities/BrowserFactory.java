@@ -12,7 +12,7 @@ public class BrowserFactory {
     static WebDriver driver;
 
     public static WebDriver startBrowser(String browserChoice, String url) {
-        if (browserChoice.equalsIgnoreCase("cHrOmE")) {
+        if (browserChoice.equalsIgnoreCase("Chrome")) {
             driver = new ChromeDriver();
         } else if (browserChoice.equalsIgnoreCase("internetexplore")) {
             driver = new InternetExplorerDriver();
